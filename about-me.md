@@ -1,0 +1,3 @@
+I am a person who wants to try a variety of things and pursue a sense of freshness. I learned some things about film editing while I was undergraduate, but I still don’t know much about creative practice. I am currently interested in these areas of big data and interaction design. I feel that it is a very cool thing to create a work in a field that I have not tried through my own learning from scratch, especially in the field of big data visualization.
+Currently, my favorite project is Histography, which is an interactive timeline spanning 14 billion years of history, from the Big Bang to 2017. 
+LINK:http://histography.io
